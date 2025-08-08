@@ -1,0 +1,46 @@
+# Derleme çıktı dosyaları
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.out
+
+# Yedek dosyalar
+*~
+*.bak
+
+# Derleme klasörleri
+/build/
+/Debug/
+/Release/
+/Obj/
+/output/
+/dist/
+/bin/
+/lib/
+
+# IDE dosyaları (STM32CubeIDE, Keil, IAR)
+*.uvprojx
+*.uvoptx
+*.uvgui.*
+*.dep
+*.d
+*.eww
+*.ewd
+*.ewp
+.settings/
+.metadata/
+*.launch
+
+# VS Code ayarları
+.vscode/
+
+# macOS sistem dosyaları
+.DS_Store
+
+# Windows sistem dosyaları
+Thumbs.db
+desktop.ini
