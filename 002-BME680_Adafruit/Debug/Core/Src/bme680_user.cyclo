@@ -1,0 +1,7 @@
+../Core/Src/bme680_user.c:16:8:user_i2c_read	2
+../Core/Src/bme680_user.c:20:8:user_i2c_write	2
+../Core/Src/bme680_user.c:24:6:user_delay_us	1
+../Core/Src/bme680_user.c:37:6:BME680_Init	2
+../Core/Src/bme680_user.c:70:6:BME680_Read	3
+../Core/Src/bme680_user.c:86:8:BME680_Read_WithIAQ	9
+../Core/Src/bme680_user.c:131:6:Sensor_Fault_Recovery	6
